@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FEFBF1;
+    padding: 40px;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    list-style: none;
+    margin-top: 20px;
+    font-family: sans-serif;
+}
+
+#business {
+    margin-top: 120px;
+    margin-left: 72px;
+    font-size: 11px;
+    color: #703412;
+    text-transform: uppercase;
+    letter-spacing: 1.6px;
+}
+
+#founders {
+    margin-left: 72px;
+    margin-top: 60px;
+    font-size: 80px;
+    line-height: 88px;
+    color: #703412;
+}
+
+.sahifa2-sarlovha {
+    margin-left: 72px;
+    color: #703412;
+}
+
+.container {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 40px;
+}
+
+.card img {
+    width: 400px;
+    height: 400px;
+    margin-left: 75px;
+    border-radius: 15px;
+}
+
+.card h3, .card p {
+    margin-left: 75px;
+    margin-top: 10px;
+    color: #703412;
+}
+@media (max-width: 768px) {
+
+    .navbar ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #business,
+    #founders,
+    .sahifa2-sarlovha {
+        margin-left: 10px;
+        text-align: left;
+    }
+
+    #founders {
+        font-size: 40px;
+        line-height: 45px;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card img {
+        width: 100%;
+        height: auto;
+        margin-left: 0;
+    }
+
+    .card h3,
+    .card p {
+        margin-left: 0;
+        text-align: center;
+    }
+}
+.footer {
+    background: #0B3F32;
+    color: white;
+    padding: 80px 70px;
+    margin-top: 100px;
+    font-family: Arial, sans-serif;
+}
+
+.footer h4 {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #9FB9AC;
+    margin-bottom: 20px;
+}
+
+.footer h1 {
+    font-size: 28px;
+    line-height: 38px;
+    margin-bottom: 60px;
+    font-weight: 400;
+}
+
+.footer-columns {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 80px;
+}
+
+.footer .col p {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.footer .copyright {
+    font-size: 13px;
+    color: #88A89C;
+}
+@media (max-width: 768px) {
+    .footer {
+        padding: 40px 20px;
+    }
+
+    .footer-columns {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
